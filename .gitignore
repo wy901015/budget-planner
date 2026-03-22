@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.vercel
+*.log
+__pycache__/
+*.pyc
+
+# 随手记导出常含隐私，默认不入库；若要纳入版本控制请删除下一行
+*.csv
